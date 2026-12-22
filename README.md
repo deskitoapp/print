@@ -8,6 +8,8 @@ Design & print barcode, QR & GS1 labels plus PDF forms on WiFi/LAN printers.<br>
 
 <p align="center">
 <a href="#download">Download</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
+<a href="docs/faq.md">FAQ</a> ·
 <a href="#privacy">Privacy</a> ·
 <a href="https://www.deskito.app/en/print">Website</a> ·
 <a href="https://github.com/deskitoapp">More Deskito apps</a>
@@ -83,6 +85,15 @@ Zebra PDF Direct (port 9100), IPP/IPPS (PDF or PWG Raster) and Android PDF print
 Yes. Load local CSV, .xlsx, .ods or JSON files, or run read-only SQL SELECT queries with @param binding on PostgreSQL, MySQL/MariaDB and SQL Server.
 
 Part of the Deskito suite (deskito.app): essential, local-first offline apps with no account and no cloud. Free for personal and educational use. Privacy: https://deskito.app/en/privacy/print
+
+## Guides
+
+- [How to batch-print labels from CSV/spreadsheets or read-only LAN DB & PIN kiosk mode](docs/guides/en/batch-print-labels-from-csv-spreadsheets-or-read.md)
+- [How to design and print EAN, GS1-128 & QR barcode labels on your local network](docs/guides/en/design-print-ean-gs1-128-qr-barcode-labels.md)
+
+All guides and languages: [docs/guides](docs/guides/README.md) · [FAQ](docs/faq.md)
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
