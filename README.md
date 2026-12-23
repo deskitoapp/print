@@ -22,7 +22,7 @@
 <a href="https://www.deskito.app/en/print">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Print running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Print running on Windows"></p>
 
 Deskito Print is a label designer, barcode generator and PDF report builder. Design a label once, then print it by filling fields by hand, scanning barcodes at a packing bench, or pulling rows from a spreadsheet or a read-only database query. Every print is an exact PDF of your preview. Everything runs on your device and local network.
 
